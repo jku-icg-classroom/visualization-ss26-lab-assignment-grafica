@@ -1,26 +1,26 @@
 {
     "submission_id": 1,
     "submission_type": "proposal",
-    "team_name": "Team Name",
+    "team_name": "Grafica",
     "students": [
         {
-            "first_name": "First",
-            "last_name": "Last",
+            "first_name": "Amr",
+            "last_name": "Abdullah",
             "workload": 0.25
         },
         {
-            "first_name": "First",
-            "last_name": "Last",
+            "first_name": "Mihajlo",
+            "last_name": "Živić",
             "workload": 0.25
         },
         {
-            "first_name": "First",
-            "last_name": "Last",
+            "first_name": "Marlon",
+            "last_name": "Orta",
             "workload": 0.25
         },
         {
-            "first_name": "First",
-            "last_name": "Last",
+            "first_name": "Mohammad Shadik",
+            "last_name": "Ansari",
             "workload": 0.25
         }
     ]
