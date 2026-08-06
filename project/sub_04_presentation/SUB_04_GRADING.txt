@@ -1,0 +1,12 @@
+Dear team Grafica,
+
+please find your points and feedback for Submission 4 below. Note that these grades are considered final and subject to change only in cases of severe misunderstandings. As we cannot monitor any GitHub threads, please direct any questions to the course email vis-course@jku.at.
+
+Best regards,
+the Visualization UE Team
+
+-----
+
+Submission 4: 12.5/15 points
+
+Time bit too long; brief and good dataset description; listerd hypotheses separately rather than together with results; slides clear with not too much text (except for maybe B2); A2 discussion a bit questionable (no insights about 90s despite explicit hypothesis); interesting pattern for B1; Q&A mixed (downplayed value of interaction and admitted to "cheating" with hypothesis).

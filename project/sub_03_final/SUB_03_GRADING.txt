@@ -1,0 +1,14 @@
+Dear team Grafica,
+
+please find your points and feedback for Submission 3 below. Note that these grades are considered final and subject to change only in cases of severe misunderstandings. As we cannot monitor any GitHub threads, please direct any questions to the course email vis-course@jku.at.
+
+Best regards,
+the Visualization UE Team
+
+-----
+
+Submission 3: 24/40 points
+
+Visualization -- Too simple (Major; Both static line charts, no interactivity. B2 small multiples is an attempt; B1 is very plain.)
+
+Other comments: Saved final submission as sub_03_intermediate.ipynb.
